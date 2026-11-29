@@ -111,35 +111,35 @@
       <p class="knopf-reihe"><a class="knopf" href="../kalender/montag.ics" download>15 minutes every Monday in your calendar</a><a class="knopf knopf--leise" href="../techniken/">All techniques</a></p>
     </header>
     <div class="heute sektion--eng">
-      <div data-heute data-heute-datum="2026-11-22"><article class="karte--gross rolle-gross" data-technik="t01" data-guertel-nr="1" data-schmiede>
-<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">01</span><div>
-<h2 class="heute__titel">The Interrogation<small>No. 1: Get interviewed before you write</small></h2>
-<ul class="metazeile"><li><span class="knoten" data-guertel-nr="1">White belt</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>No add-on license, in Microsoft Copilot Chat</a></li><li><span>Try it: approx. 10 min</span></li></ul>
+      <div data-heute data-heute-datum="2026-11-29"><article class="karte--gross rolle-gross" data-technik="t07" data-guertel-nr="2" data-schmiede>
+<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">07</span><div>
+<h2 class="heute__titel">The View from the End<small>No. 7: Pre-mortem for a project</small></h2>
+<ul class="metazeile"><li><span class="knoten" data-guertel-nr="2">Yellow belt</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>No add-on license, in Microsoft Copilot Chat</a></li><li><span>Try it: approx. 10 min</span></li></ul>
 </div></div>
-<p class="abschnitt__problem">You need to write a job ad and the input box is empty. You only notice what belongs in it when someone asks.</p>
+<p class="abschnitt__problem">The new project starts soon and the plan looks good. In the meeting, nobody said what could go wrong, because nobody wants to look like the one holding things back.</p>
 <details class="schmiede-klappe" data-nur-js><summary>Make it yours</summary><div class="schmiede">
-<div class="schmiede__kopf"><p class="schmiede__hinweis">Nothing leaves your browser. Company name, role and industry come from your profile in My Dojo.</p></div>
-<div class="schmiede__feld"><label for="heute-f1">Text type</label><input id="heute-f1" type="text" data-ph-feld="Text type" autocomplete="off" aria-describedby="heute-f1-h"><small id="heute-f1-h">e.g. a quote, a job ad, an email to the team</small></div>
-<div class="schmiede__feld"><label for="heute-f2">Recipient</label><input id="heute-f2" type="text" data-ph-feld="Recipient" autocomplete="off" aria-describedby="heute-f2-h"><small id="heute-f2-h">e.g. customers, the team, applicants</small></div>
-<div class="schmiede__feld"><label for="heute-f3">Role</label><input id="heute-f3" type="text" data-ph-feld="Role" autocomplete="off"></div>
-<div class="schmiede__feld"><label for="heute-f4">Company name</label><input id="heute-f4" type="text" data-ph-feld="Company name" autocomplete="off"></div>
+<div class="schmiede__kopf"><p class="schmiede__hinweis">Nothing leaves your browser.</p></div>
+<div class="schmiede__feld schmiede__feld--breit"><label for="heute-f1">Project text</label><textarea id="heute-f1" data-ph-feld="Project text" rows="4" aria-describedby="heute-f1-h"></textarea><small id="heute-f1-h">e.g. description in three sentences</small></div>
+<div class="schmiede__feld"><label for="heute-f2">Start</label><input id="heute-f2" type="text" data-ph-feld="Start" autocomplete="off" aria-describedby="heute-f2-h"><small id="heute-f2-h">e.g. date</small></div>
+<div class="schmiede__feld"><label for="heute-f3">Project goal</label><input id="heute-f3" type="text" data-ph-feld="Project goal" autocomplete="off" aria-describedby="heute-f3-h"><small id="heute-f3-h">e.g. one measurable goal</small></div>
+<div class="schmiede__feld"><label for="heute-f4">Point in time</label><input id="heute-f4" type="text" data-ph-feld="Point in time" autocomplete="off" aria-describedby="heute-f4-h"><small id="heute-f4-h">e.g. a date six months after the start</small></div>
 </div></details>
 <div class="rolle" data-rolle>
 <div class="rolle__kopf"><p class="rolle__titel">Prompt to copy</p></div>
-<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Goal:</span> Help me write <span class="ph" data-ph="Text type">[Text type, e.g. a quote, a job ad, an email to the team]</span>. Do not write anything yet.</mark>
+<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Goal:</span> Help me find reasons for failure while the project has not started yet.</mark>
 
-<mark class="teil teil--kontext"><span class="teil__label">Context:</span> The text is for <span class="ph" data-ph="Recipient">[Recipient, e.g. customers, the team, applicants]</span>. I am <span class="ph" data-ph="Role">[Role]</span> at <span class="ph" data-ph="Company name">[Company name]</span>.</mark>
+<mark class="teil teil--kontext"><span class="teil__label">Context:</span> Project: <span class="ph" data-ph="Project text">[Project text, e.g. description in three sentences]</span>. Start: <span class="ph" data-ph="Start">[Start, e.g. date]</span>. Goal: <span class="ph" data-ph="Project goal">[Project goal, e.g. one measurable goal]</span>.</mark>
 
-<mark class="teil teil--quelle"><span class="teil__label">Source:</span> Only my answers. Mark anything I have not told you with [OPEN] in the text.</mark>
+<mark class="teil teil--quelle"><span class="teil__label">Source:</span> Only my description and general project knowledge. Label every assumption as an assumption.</mark>
 
 <mark class="teil teil--erwartung"><span class="teil__label">Expectations:</span>
-1. First ask me questions, exactly one per message. Wait for my answer each time.
-2. Only ask what you really need for a good text, for example the occasion, what the recipient should do afterward, hard facts and tone.
-3. When you know enough, after seven questions at the latest, summarize my answers in five bullet points and ask whether they are correct.
-4. Only after my “Yes” do you write the text, in plain English and without filler phrases.</mark></pre>
-<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copied. Now paste it into Microsoft Copilot Chat." data-nur-js>Copy prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique from the Power Platform Dojo: copilot.ninja/en/1&#10;Source: Microsoft Learn, as of October 15, 2026" data-nur-js>Pass it on</button><p class="rolle__status" role="status"></p></div>
+1. Assume it is <span class="ph" data-ph="Point in time">[Point in time, e.g. a date six months after the start]</span> and the project has clearly failed. Tell in no more than 150 words how it came to that.
+2. The seven causes you consider most likely, each with an early warning sign I can watch for from the first week.
+3. For the two most dangerous causes, one measure each that I can put in place before the start.
+4. The assumption in my description that has the weakest support.</mark></pre>
+<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copied. Now paste it into Microsoft Copilot Chat." data-nur-js>Copy prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique from the Power Platform Dojo: copilot.ninja/en/7&#10;Source: Microsoft Learn, as of October 15, 2026" data-nur-js>Pass it on</button><p class="rolle__status" role="status"></p></div>
 </div>
-<p><a class="knopf knopf--leise" href="../techniken/erst-befragen-dann-schreiben/">Full technique with guide, limits and source</a></p>
+<p><a class="knopf knopf--leise" href="../techniken/pre-mortem-fuer-projekte/">Full technique with guide, limits and source</a></p>
 </article></div>
       <aside class="heute__seite" aria-label="Your path">
         <div class="naechster" data-naechster-schritt>

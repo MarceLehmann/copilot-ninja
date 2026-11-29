@@ -161,11 +161,11 @@ html:not(.js) [data-nur-js], html.js [data-ohne-js] { display: none !important; 
 @media (max-width: 419px) { .marke__name { font-size: .92rem; } }
 .nav { display: none; }
 .nav ul { display: flex; gap: .2rem; list-style: none; margin: 0; padding: 0; }
-.nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .75rem; color: var(--ink); font-weight: 500; text-decoration: none; border-radius: var(--r-md); }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .6rem; color: var(--ink); font-weight: 500; text-decoration: none; border-radius: var(--r-md); white-space: nowrap; }
 .nav a:hover { background: var(--surface-2); }
 .nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--signal); border-radius: 0; }
 .kopf__aktionen { display: flex; align-items: center; gap: .1rem; }
-.kopf__suche kbd { display: none; margin-left: .35rem; }
+.kopf__suche kbd { display: none; margin-left: .35rem; white-space: nowrap; }
 /* Sprachwahl DE/EN (16.10.2026): Textlink auf die Entsprechung der Seite, Trefferflaeche 44 px hoch */
 .sprachwahl { display: inline-grid; place-items: center; min-width: 40px; min-height: 44px; padding: 0 .35rem; color: var(--ink); font-size: .95rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; border-radius: var(--r-md); }
 .sprachwahl:hover { background: var(--surface-2); text-decoration: underline; }
@@ -180,9 +180,9 @@ html:not(.js) [data-nur-js], html.js [data-ohne-js] { display: none !important; 
 .sprachen__liste a:hover { background: var(--surface-2); text-decoration: underline; }
 .sprachen__liste a[aria-current] { font-weight: 600; }
 .sprachen__kurz { min-width: 1.6rem; font-weight: 600; letter-spacing: .04em; color: var(--ink-muted); }
-@media (min-width: 900px) { .nav { display: block; } .kopf__suche kbd { display: inline; } }
+@media (min-width: 1200px) { .nav { display: block; } }
 /* Ohne JavaScript gibt es kein Menue: dann steht die Navigation mobil als zweite Zeile im Kopf */
-@media (max-width: 899px) { html:not(.js) .kopf__innen { flex-wrap: wrap; padding-block: .25rem; } html:not(.js) .nav { display: block; width: 100%; order: 3; } html:not(.js) .nav ul { flex-wrap: wrap; } }
+@media (max-width: 1199px) { html:not(.js) .kopf__innen { flex-wrap: wrap; padding-block: .25rem; } html:not(.js) .nav { display: block; width: 100%; order: 3; } html:not(.js) .nav ul { flex-wrap: wrap; } }
 @media (max-width: 359px) { .kopf__aktionen .knopf-icon { min-width: 40px; padding: 0 .3rem; } .kopf__innen { gap: .3rem; } .marke { gap: .4rem; } .marke__name { font-size: .9rem; } .marke__zusatz { font-size: .75rem; letter-spacing: .08em; } }
 .menue { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; padding: 0 var(--gutter) 2rem; background: var(--paper); color: var(--ink); overflow-y: auto; }
 .menue__kopf { display: flex; justify-content: space-between; align-items: center; min-height: var(--kopf-h); border-bottom: 3px solid var(--site); margin-bottom: 1rem; }
