@@ -182,7 +182,7 @@ html:not(.js) [data-nur-js], html.js [data-ohne-js] { display: none !important; 
 .sprachen__kurz { min-width: 1.6rem; font-weight: 600; letter-spacing: .04em; color: var(--ink-muted); }
 @media (min-width: 1200px) { .nav { display: block; } }
 /* Ohne JavaScript gibt es kein Menue: dann steht die Navigation mobil als zweite Zeile im Kopf */
-@media (max-width: 1199px) { html:not(.js) .kopf__innen { flex-wrap: wrap; padding-block: .25rem; } html:not(.js) .nav { display: block; width: 100%; order: 3; } html:not(.js) .nav ul { flex-wrap: wrap; } }
+@media (max-width: 1199.98px) { html:not(.js) .kopf__innen { flex-wrap: wrap; padding-block: .25rem; } html:not(.js) .nav { display: block; width: 100%; order: 3; } html:not(.js) .nav ul { flex-wrap: wrap; } }
 @media (max-width: 359px) { .kopf__aktionen .knopf-icon { min-width: 40px; padding: 0 .3rem; } .kopf__innen { gap: .3rem; } .marke { gap: .4rem; } .marke__name { font-size: .9rem; } .marke__zusatz { font-size: .75rem; letter-spacing: .08em; } }
 .menue { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; padding: 0 var(--gutter) 2rem; background: var(--paper); color: var(--ink); overflow-y: auto; }
 .menue__kopf { display: flex; justify-content: space-between; align-items: center; min-height: var(--kopf-h); border-bottom: 3px solid var(--site); margin-bottom: 1rem; }
