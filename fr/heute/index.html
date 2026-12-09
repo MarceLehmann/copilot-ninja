@@ -111,35 +111,32 @@
       <p class="knopf-reihe"><a class="knopf" href="../kalender/montag.ics" download>15 minutes chaque lundi dans ton calendrier</a><a class="knopf knopf--leise" href="../techniken/">Toutes les techniques</a></p>
     </header>
     <div class="heute sektion--eng">
-      <div data-heute data-heute-datum="2026-11-29"><article class="karte--gross rolle-gross" data-technik="t07" data-guertel-nr="2" data-schmiede>
-<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">07</span><div>
-<h2 class="heute__titel">Le regard depuis la fin<small>N° 7 : Pre-mortem pour un projet</small></h2>
-<ul class="metazeile"><li><span class="knoten" data-guertel-nr="2">Ceinture jaune</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>Sans licence supplémentaire dans Microsoft Copilot Chat</a></li><li><span>À essayer : env. 10 min</span></li></ul>
+      <div data-heute data-heute-datum="2026-12-09"><article class="karte--gross rolle-gross" data-technik="t03" data-guertel-nr="1" data-schmiede>
+<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">03</span><div>
+<h2 class="heute__titel">Le pinceau d'encre<small>N° 3 : Des images de diapositives dans un style uniforme</small></h2>
+<ul class="metazeile"><li><span class="knoten" data-guertel-nr="1">Ceinture blanche</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>Sans licence supplémentaire dans Microsoft Copilot Chat, avec génération d'images</a></li><li><span>À essayer : env. 10 min</span></li></ul>
 </div></div>
-<p class="abschnitt__problem">Le nouveau projet démarre bientôt, la planification a bonne allure. En réunion, personne n'a dit ce qui pourrait mal tourner, parce que personne ne veut passer pour un frein.</p>
+<p class="abschnitt__problem">La présentation pour l'événement client est prête, mais les images viennent de partout. Ensemble, on dirait un marché aux puces.</p>
 <details class="schmiede-klappe" data-nur-js><summary>Adapte-le pour toi</summary><div class="schmiede">
 <div class="schmiede__kopf"><p class="schmiede__hinweis">Rien ne quitte ton navigateur.</p></div>
-<div class="schmiede__feld schmiede__feld--breit"><label for="heute-f1">Texte du projet</label><textarea id="heute-f1" data-ph-feld="Texte du projet" rows="4" aria-describedby="heute-f1-h"></textarea><small id="heute-f1-h">p. ex. description en trois phrases</small></div>
-<div class="schmiede__feld"><label for="heute-f2">Début</label><input id="heute-f2" type="text" data-ph-feld="Début" autocomplete="off" aria-describedby="heute-f2-h"><small id="heute-f2-h">p. ex. date</small></div>
-<div class="schmiede__feld"><label for="heute-f3">Objectif du projet</label><input id="heute-f3" type="text" data-ph-feld="Objectif du projet" autocomplete="off" aria-describedby="heute-f3-h"><small id="heute-f3-h">p. ex. un objectif mesurable</small></div>
-<div class="schmiede__feld"><label for="heute-f4">Moment</label><input id="heute-f4" type="text" data-ph-feld="Moment" autocomplete="off" aria-describedby="heute-f4-h"><small id="heute-f4-h">p. ex. une date six mois après le début</small></div>
+<div class="schmiede__feld"><label for="heute-f1">Occasion</label><input id="heute-f1" type="text" data-ph-feld="Occasion" autocomplete="off" aria-describedby="heute-f1-h"><small id="heute-f1-h">p. ex. un événement client</small></div>
+<div class="schmiede__feld schmiede__feld--breit"><label for="heute-f2">Motif</label><textarea id="heute-f2" data-ph-feld="Motif" rows="4" aria-describedby="heute-f2-h"></textarea><small id="heute-f2-h">p. ex. deux mains placent une pièce de puzzle dans un immeuble de bureaux</small></div>
+<div class="schmiede__feld"><label for="heute-f3">Couleur d'accent</label><input id="heute-f3" type="text" data-ph-feld="Couleur d'accent" autocomplete="off" aria-describedby="heute-f3-h"><small id="heute-f3-h">p. ex. rouge foncé</small></div>
 </div></details>
 <div class="rolle" data-rolle>
 <div class="rolle__kopf"><p class="rolle__titel">Prompt à copier</p></div>
-<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Objectif :</span> Aide-moi à trouver des raisons d'échec tant que le projet n'a pas encore commencé.</mark>
+<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Objectif :</span> Génère une image pour une diapositive de présentation.</mark>
 
-<mark class="teil teil--kontext"><span class="teil__label">Contexte :</span> Projet : <span class="ph" data-ph="Texte du projet">[Texte du projet, p. ex. description en trois phrases]</span>. Début : <span class="ph" data-ph="Début">[Début, p. ex. date]</span>. Objectif : <span class="ph" data-ph="Objectif du projet">[Objectif du projet, p. ex. un objectif mesurable]</span>.</mark>
-
-<mark class="teil teil--quelle"><span class="teil__label">Source :</span> Uniquement ma description et des connaissances générales de gestion de projet. Signale chaque supposition comme une supposition.</mark>
+<mark class="teil teil--kontext"><span class="teil__label">Contexte :</span> La présentation est destinée à <span class="ph" data-ph="Occasion">[Occasion, p. ex. un événement client]</span>. Toutes les images de cette présentation doivent sembler venir de la même main.</mark>
 
 <mark class="teil teil--erwartung"><span class="teil__label">Attentes :</span>
-1. Imagine que nous sommes le <span class="ph" data-ph="Moment">[Moment, p. ex. une date six mois après le début]</span> et que le projet a clairement échoué. Raconte en 150 mots au maximum comment on en est arrivé là.
-2. Les sept causes que tu juges les plus probables, chacune avec un signe avant-coureur que je peux observer dès la première semaine.
-3. Pour les deux causes les plus dangereuses, une mesure chacune que je peux mettre en oeuvre avant le démarrage.
-4. L'hypothèse de ma description qui est la moins bien étayée.</mark></pre>
-<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copié. Colle-le maintenant dans Microsoft Copilot Chat." data-nur-js>Copier le prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique du Power Platform Dojo : copilot.ninja/fr/7&#10;Source : Microsoft Learn, état au 15 octobre 2026" data-nur-js>Transmettre</button><p class="rolle__status" role="status"></p></div>
+Motif : <span class="ph" data-ph="Motif">[Motif, p. ex. deux mains placent une pièce de puzzle dans un immeuble de bureaux]</span>
+Style : dessin à l'encre, en aplats, beaucoup de blanc, uniquement <span class="ph" data-ph="Couleur d'accent">[Couleur d'accent, p. ex. rouge foncé]</span> et noir.
+Format : paysage. Motif dans la moitié droite, surface libre à gauche pour le texte.
+Exclusion : pas de texte dans l'image, pas de logos, pas de personnages connus, pas de vraies personnes.</mark></pre>
+<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copié. Colle-le maintenant dans Microsoft Copilot Chat." data-nur-js>Copier le prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique du Power Platform Dojo : copilot.ninja/fr/3&#10;Source : Microsoft Learn, état au 15 octobre 2026" data-nur-js>Transmettre</button><p class="rolle__status" role="status"></p></div>
 </div>
-<p><a class="knopf knopf--leise" href="../techniken/pre-mortem-fuer-projekte/">Technique complète avec guide, limites et source</a></p>
+<p><a class="knopf knopf--leise" href="../techniken/folienbilder-einheitlicher-stil/">Technique complète avec guide, limites et source</a></p>
 </article></div>
       <aside class="heute__seite" aria-label="Ton parcours">
         <div class="naechster" data-naechster-schritt>
@@ -168,6 +165,7 @@
           <li><a href="../gratis/">Microsoft Copilot est-il gratuit ?</a></li>
           <li><a href="../heute/">Technique du jour</a></li>
           <li><a href="../vier-wochen/">Parcourir toutes les ceintures en quatre semaines</a></li>
+          <li><a href="../stufen/">Copilot étape par étape</a></li>
           <li><a href="../kalender/montag.ics" download>15 minutes chaque lundi dans ton calendrier</a></li>
         </ul>
       </nav>

@@ -110,7 +110,7 @@ const ALTE_ANKER = ['notizen-zu-protokoll', 'antwort-auf-kundenmail', 'tabelle-p
 // dojo-seiten.js und dojo-extra.js neu gedeckelt, Schriftdateien gedeckelt. Ueber 120 Prozent bricht der Build ab.
 // Review 15.10.2026: site.css 46 auf 49 (Startseite mit Gratis-Check, Pfadzeilen, kompakter Technik des Tages),
 // gratis.js 9 auf 11 (Urteil im Ergebnis, Vorauswahl von der Startseite). Die Startseite selbst ist um ein Viertel kleiner.
-const BUDGET = { 'assets/css/site.css': 49, 'assets/css/technik.css': 6, 'assets/css/dojo.css': 6, 'assets/css/gratis.css': 8, 'assets/js/theme-init.js': 1, 'assets/js/core.js': 22, 'assets/js/dojo.js': 23, 'assets/js/dojo-seiten.js': 32, 'assets/js/dojo-extra.js': 9, 'assets/js/gratis.js': 11, 'assets/js/kompass.js': 5, 'assets/data/suche.json': 10, 'assets/fonts/dojo-display-600.woff2': 25, 'assets/fonts/dojo-display-700.woff2': 25, 'index.html': 60, 'assets/js/sprache.js': 3, ...Object.fromEntries(SPRACHEN.filter(x => x !== 'de').flatMap(sp => [[`${SP[sp].pfad}index.html`, 60], [`assets/data/${SP[sp].pfad}suche.json`, 11], [`assets/js/texte/${sp}.js`, 16]])), 'assets/js/count.js': 10, 'templates/partials/tusch.svg': 4 };
+const BUDGET = { 'assets/css/site.css': 49, 'assets/css/technik.css': 6, 'assets/css/dojo.css': 6, 'assets/css/gratis.css': 8, 'assets/css/stufen.css': 5, 'assets/js/theme-init.js': 1, 'assets/js/core.js': 22, 'assets/js/dojo.js': 23, 'assets/js/dojo-seiten.js': 32, 'assets/js/dojo-extra.js': 9, 'assets/js/gratis.js': 11, 'assets/js/kompass.js': 5, 'assets/data/suche.json': 10, 'assets/fonts/dojo-display-600.woff2': 25, 'assets/fonts/dojo-display-700.woff2': 25, 'index.html': 60, 'assets/js/sprache.js': 3, ...Object.fromEntries(SPRACHEN.filter(x => x !== 'de').flatMap(sp => [[`${SP[sp].pfad}index.html`, 60], [`assets/data/${SP[sp].pfad}suche.json`, 11], [`assets/js/texte/${sp}.js`, 16]])), 'assets/js/count.js': 10, 'templates/partials/tusch.svg': 4 };
 
 /* Aufruf */
 const ARGS = process.argv.slice(2);
@@ -692,7 +692,7 @@ function rahmenKontext(rel, seite, extra = {}, absolut = false) {
   const ziel = NAV_ZIEL[seite];
   const unterseite = /(nachschlagen|fragen)\/index\.html$/.test(rel);
   const cur = (n) => ziel === n ? (/^(wand|pruefung|gratis|dojo)$/.test(seite) && !unterseite ? ' aria-current="page"' : ' aria-current="true"') : '';
-  const cssExtra = seite === 'gratis' ? `<link rel="stylesheet" href="${ra}assets/css/gratis.css">\n` : /^(dojo|test|guertel|pruefung|profil)$/.test(seite) ? `<link rel="stylesheet" href="${ra}assets/css/dojo.css">\n` : seite === 'technik' ? `<link rel="stylesheet" href="${ra}assets/css/technik.css">\n` : '';
+  const cssExtra = seite === 'gratis' ? `<link rel="stylesheet" href="${ra}assets/css/gratis.css">\n` : seite === 'stufen' ? `<link rel="stylesheet" href="${ra}assets/css/stufen.css">\n` : /^(dojo|test|guertel|pruefung|profil)$/.test(seite) ? `<link rel="stylesheet" href="${ra}assets/css/dojo.css">\n` : seite === 'technik' ? `<link rel="stylesheet" href="${ra}assets/css/technik.css">\n` : '';
   // Sprachweiche nur auf der deutschen Startseite und auf 404 (nur im Browser, Suchmaschinen sehen keine Weiterleitung)
   const weiche = (istDE() && seite === 'start') || seite === '404' ? `<script src="${ra}assets/js/sprache.js" data-sprachen="${SPRACHEN.filter(x => x !== 'de').join(' ')}"></script>\n` : '';
   // Texte der Skripte in der Sprache der Seite (assets/js/texte/<code>.js, erzeugt aus data/sprachen/<code>.json, Feld js), vor core.js
@@ -945,7 +945,7 @@ function bauePflichtseiten() {
 
 /* Seiten von Hand: Rahmen-Marker fuellen. Fassungen weiterer Sprachen liegen unter <code>/ mit derselben Struktur. */
 const HAND_SEITEN = () => {
-  const liste = ['ueber/index.html', 'impressum/index.html', 'datenschutz/index.html', 'gratis/index.html', 'gratis/nachschlagen/index.html', 'pruefung/index.html', 'pruefung/fragen/index.html', 'dojo/index.html', 'dojo/profil/index.html'];
+  const liste = ['ueber/index.html', 'impressum/index.html', 'datenschutz/index.html', 'gratis/index.html', 'gratis/nachschlagen/index.html', 'pruefung/index.html', 'pruefung/fragen/index.html', 'dojo/index.html', 'dojo/profil/index.html', 'stufen/index.html'];
   const g = `${LP()}dojo/guertel`;
   const aus = liste.map(d => LP() + d);
   if (gibtEs(g)) for (const f of fs.readdirSync(path.join(ROOT, g))) if (gibtEs(`${g}/${f}/index.html`)) aus.push(`${g}/${f}/index.html`);
@@ -989,6 +989,10 @@ ${drin.length ? `<ul>${drin.map(t => `<li data-technik="${t.id}" data-guertel-nr
 </section>`;
       }).join('\n')}</div>`;
       const x = ersetzeMarker(neu, 'DOJO-LISTE', inhalt, datei); if (x !== null) neu = x;
+    }
+    // Copilot Stufe für Stufe (09.12.2026): Kurszeile aus kursZeile(), damit der Kursstatus nur an einer Stelle steht
+    if (datei === `${LP()}stufen/index.html`) {
+      const x = ersetzeMarker(neu, 'KURS', kursZeile('stufen'), datei); if (x !== null) neu = x;
     }
     schreibe(datei, neu);
   }
@@ -1050,12 +1054,14 @@ function baueGemeinsam() {
   if (gibtEs('gratis/index.html')) pfade.push(['gratis/', maxGeprueft(lies('gratis/index.html')) || daten.stand]);
   if (gibtEs('gratis/nachschlagen/index.html')) pfade.push(['gratis/nachschlagen/', maxGeprueft(lies('gratis/nachschlagen/index.html')) || daten.stand]);
   pfade.push(['vier-wochen/', STAND]);
+  // lastmod je Sprachfassung aus deren eigenem Prüfdatum (Objekt: Sprachpfad -> Datum)
+  if (gibtEs('stufen/index.html')) pfade.push(['stufen/', Object.fromEntries(SPRACHEN.map(sp => [SP[sp].pfad, (gibtEs(`${SP[sp].pfad}stufen/index.html`) && maxGeprueft(lies(`${SP[sp].pfad}stufen/index.html`))) || daten.stand]))]);
   if (gibtEs('pruefung/fragen/index.html')) pfade.push(['pruefung/fragen/', gibtEs('dojo/selbsttest.json') ? (() => { try { const j = JSON.parse(lies('dojo/selbsttest.json')); return [...JSON.stringify(j).matchAll(/"geprueft_am":"(\d{4}-\d{2}-\d{2})"/g)].map(m => m[1]).sort().pop(); } catch { return null; } })() : null]);
   if (gibtEs('pruefung/index.html')) pfade.push(['pruefung/', gibtEs('dojo/selbsttest.json') ? (() => { try { const j = JSON.parse(lies('dojo/selbsttest.json')); return [...JSON.stringify(j).matchAll(/"geprueft_am":"(\d{4}-\d{2}-\d{2})"/g)].map(m => m[1]).sort().pop(); } catch { return null; } })() : null]);
   pfade.push(['ueber/', RECHT_STAND], ['impressum/', RECHT_STAND], ['datenschutz/', '2026-11-16']);
   const alt = (pfad) => [...SPRACHEN.map(sp => `<xhtml:link rel="alternate" hreflang="${sp}" href="${BASE_URL}${SP[sp].pfad}${pfad}"/>`), `<xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${pfad}"/>`].join('');
   const eintraege = [];
-  for (const [pfad, lastmod] of pfade) for (const sp of SPRACHEN.map(x => SP[x].pfad)) eintraege.push(`  <url><loc>${BASE_URL}${sp}${pfad}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${alt(pfad)}</url>`);
+  for (const [pfad, lm] of pfade) for (const sp of SPRACHEN.map(x => SP[x].pfad)) { const lastmod = lm && typeof lm === 'object' ? lm[sp] : lm; eintraege.push(`  <url><loc>${BASE_URL}${sp}${pfad}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${alt(pfad)}</url>`); }
   schreibe('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${eintraege.join('\n')}\n</urlset>\n`);
   // robots.txt nach dem Muster von powerplatformtip.com (16.10.2026): Suchmaschinen und KI-Crawler ausdruecklich erlaubt,
   // Content-Signal in jeder Gruppe (RFC 9309: ein Crawler liest nur die Gruppe mit seinem Namen). Gilt nur an der Wurzel einer Domain.
@@ -1076,7 +1082,7 @@ function baueGemeinsam() {
     setzeSprache(sp);
     const u = (p) => `${BASE_L}${p}`;
     teil[sp] = {
-      seiten: [`- [${T('Technik-Wand')}](${u('techniken/')}): ${T('alle Techniken nach Gürtel, mit Zugang (ohne Zusatzlizenz, Lizenz, Copilot Studio)')}`, `- [${T('Ist Microsoft Copilot gratis?')}](${u('gratis/')}): ${T('Lizenz-Check in vier Fragen, was ohne Zusatzlizenz geht, mit Quelle und Prüfdatum je Aussage')}`, `- [${T('Gürtelprüfung')}](${u('pruefung/')}): ${T('Welcher Copilot-Gürtel bist du? Sieben Fragen, eine pro Gürtel')}`, `- [${T('Alle Fragen der Gürtelprüfung')}](${u('pruefung/fragen/')}): ${T('jede Frage mit Auflösung und Quelle')}`, `- [${T('Copilot ohne Zusatzlizenz: jede Bedingung mit Quelle')}](${u('gratis/nachschlagen/')}): ${T('Mythen, App-Stufen, Wortlaut der Bedingungen, häufige Fragen, Prüfprotokoll')}`, `- [${T('In vier Wochen durch alle Gürtel')}](${u('vier-wochen/')}): ${T('freier Plan zum Selbstlernen')}`, `- [${T('Über das Dojo')}](${u('ueber/')}): ${T('Methode, Dojo-Regeln, was die Seite nicht ist')}`],
+      seiten: [`- [${T('Technik-Wand')}](${u('techniken/')}): ${T('alle Techniken nach Gürtel, mit Zugang (ohne Zusatzlizenz, Lizenz, Copilot Studio)')}`, `- [${T('Ist Microsoft Copilot gratis?')}](${u('gratis/')}): ${T('Lizenz-Check in vier Fragen, was ohne Zusatzlizenz geht, mit Quelle und Prüfdatum je Aussage')}`, `- [${T('Gürtelprüfung')}](${u('pruefung/')}): ${T('Welcher Copilot-Gürtel bist du? Sieben Fragen, eine pro Gürtel')}`, `- [${T('Alle Fragen der Gürtelprüfung')}](${u('pruefung/fragen/')}): ${T('jede Frage mit Auflösung und Quelle')}`, `- [${T('Copilot ohne Zusatzlizenz: jede Bedingung mit Quelle')}](${u('gratis/nachschlagen/')}): ${T('Mythen, App-Stufen, Wortlaut der Bedingungen, häufige Fragen, Prüfprotokoll')}`, `- [${T('In vier Wochen durch alle Gürtel')}](${u('vier-wochen/')}): ${T('freier Plan zum Selbstlernen')}`, `- [${T('Copilot Stufe für Stufe')}](${u('stufen/')}): ${T('fünf Stufen vom ersten Prompt in Copilot Chat bis zum Agent in Copilot Studio, je mit Lizenz, passenden Techniken und Quelle')}`,`- [${T('Über das Dojo')}](${u('ueber/')}): ${T('Methode, Dojo-Regeln, was die Seite nicht ist')}`],
       liste: TECHNIKEN.map(t => `- [${T('Nr.')} ${t.nr} ${titelKombi(t)}](${urlTechnik(t)}): ${t.nutzen || ''} ${T('Stand')} ${datumCH(t.geprueft_am)}.`),
       grund: GRUNDFORMEN.map(t => `- [${t.titel}](${urlTechnik(t)}): ${T('Stand')} ${datumCH(t.geprueft_am)}.`),
       voll: sortiert.map(t => volltext(t)), titelT: T('Techniken'), titelG: T('Grundformen')
@@ -1134,7 +1140,7 @@ function minifiziere(css) {
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => strings[Number(i)]);
 }
 function baueCss() {
-  for (const f of ['site', 'technik', 'gratis', 'dojo', 'druck']) {
+  for (const f of ['site', 'technik', 'gratis', 'dojo', 'druck', 'stufen']) {
     const q = `templates/css/${f}.css`;
     if (!gibtEs(q)) { fehler(`${q} fehlt`); continue; }
     const css = lies(q);

@@ -111,35 +111,32 @@
       <p class="knopf-reihe"><a class="knopf" href="../kalender/montag.ics" download>15 minutes every Monday in your calendar</a><a class="knopf knopf--leise" href="../techniken/">All techniques</a></p>
     </header>
     <div class="heute sektion--eng">
-      <div data-heute data-heute-datum="2026-11-29"><article class="karte--gross rolle-gross" data-technik="t07" data-guertel-nr="2" data-schmiede>
-<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">07</span><div>
-<h2 class="heute__titel">The View from the End<small>No. 7: Pre-mortem for a project</small></h2>
-<ul class="metazeile"><li><span class="knoten" data-guertel-nr="2">Yellow belt</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>No add-on license, in Microsoft Copilot Chat</a></li><li><span>Try it: approx. 10 min</span></li></ul>
+      <div data-heute data-heute-datum="2026-12-09"><article class="karte--gross rolle-gross" data-technik="t03" data-guertel-nr="1" data-schmiede>
+<div class="heute__kopf"><span class="heute__nr" aria-hidden="true">03</span><div>
+<h2 class="heute__titel">The Ink Brush<small>No. 3: Slide images in one consistent style</small></h2>
+<ul class="metazeile"><li><span class="knoten" data-guertel-nr="1">White belt</span></li><li><a class="zugang zugang--frei" href="../gratis/nachschlagen/#chat-ohne-zusatzlizenz"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>No add-on license, in Microsoft Copilot Chat with image generation</a></li><li><span>Try it: approx. 10 min</span></li></ul>
 </div></div>
-<p class="abschnitt__problem">The new project starts soon and the plan looks good. In the meeting, nobody said what could go wrong, because nobody wants to look like the one holding things back.</p>
+<p class="abschnitt__problem">The presentation for the customer event is done, but the images come from everywhere. Together they look like a flea market.</p>
 <details class="schmiede-klappe" data-nur-js><summary>Make it yours</summary><div class="schmiede">
 <div class="schmiede__kopf"><p class="schmiede__hinweis">Nothing leaves your browser.</p></div>
-<div class="schmiede__feld schmiede__feld--breit"><label for="heute-f1">Project text</label><textarea id="heute-f1" data-ph-feld="Project text" rows="4" aria-describedby="heute-f1-h"></textarea><small id="heute-f1-h">e.g. description in three sentences</small></div>
-<div class="schmiede__feld"><label for="heute-f2">Start</label><input id="heute-f2" type="text" data-ph-feld="Start" autocomplete="off" aria-describedby="heute-f2-h"><small id="heute-f2-h">e.g. date</small></div>
-<div class="schmiede__feld"><label for="heute-f3">Project goal</label><input id="heute-f3" type="text" data-ph-feld="Project goal" autocomplete="off" aria-describedby="heute-f3-h"><small id="heute-f3-h">e.g. one measurable goal</small></div>
-<div class="schmiede__feld"><label for="heute-f4">Point in time</label><input id="heute-f4" type="text" data-ph-feld="Point in time" autocomplete="off" aria-describedby="heute-f4-h"><small id="heute-f4-h">e.g. a date six months after the start</small></div>
+<div class="schmiede__feld"><label for="heute-f1">Occasion</label><input id="heute-f1" type="text" data-ph-feld="Occasion" autocomplete="off" aria-describedby="heute-f1-h"><small id="heute-f1-h">e.g. a customer event</small></div>
+<div class="schmiede__feld schmiede__feld--breit"><label for="heute-f2">Subject</label><textarea id="heute-f2" data-ph-feld="Subject" rows="4" aria-describedby="heute-f2-h"></textarea><small id="heute-f2-h">e.g. two hands placing a puzzle piece into an office building</small></div>
+<div class="schmiede__feld"><label for="heute-f3">Accent color</label><input id="heute-f3" type="text" data-ph-feld="Accent color" autocomplete="off" aria-describedby="heute-f3-h"><small id="heute-f3-h">e.g. dark red</small></div>
 </div></details>
 <div class="rolle" data-rolle>
 <div class="rolle__kopf"><p class="rolle__titel">Prompt to copy</p></div>
-<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Goal:</span> Help me find reasons for failure while the project has not started yet.</mark>
+<pre class="code" id="heute-text"><mark class="teil teil--ziel"><span class="teil__label">Goal:</span> Create an image for a presentation slide.</mark>
 
-<mark class="teil teil--kontext"><span class="teil__label">Context:</span> Project: <span class="ph" data-ph="Project text">[Project text, e.g. description in three sentences]</span>. Start: <span class="ph" data-ph="Start">[Start, e.g. date]</span>. Goal: <span class="ph" data-ph="Project goal">[Project goal, e.g. one measurable goal]</span>.</mark>
-
-<mark class="teil teil--quelle"><span class="teil__label">Source:</span> Only my description and general project knowledge. Label every assumption as an assumption.</mark>
+<mark class="teil teil--kontext"><span class="teil__label">Context:</span> The presentation is for <span class="ph" data-ph="Occasion">[Occasion, e.g. a customer event]</span>. All images in this presentation should look like they come from one hand.</mark>
 
 <mark class="teil teil--erwartung"><span class="teil__label">Expectations:</span>
-1. Assume it is <span class="ph" data-ph="Point in time">[Point in time, e.g. a date six months after the start]</span> and the project has clearly failed. Tell in no more than 150 words how it came to that.
-2. The seven causes you consider most likely, each with an early warning sign I can watch for from the first week.
-3. For the two most dangerous causes, one measure each that I can put in place before the start.
-4. The assumption in my description that has the weakest support.</mark></pre>
-<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copied. Now paste it into Microsoft Copilot Chat." data-nur-js>Copy prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique from the Power Platform Dojo: copilot.ninja/en/7&#10;Source: Microsoft Learn, as of October 15, 2026" data-nur-js>Pass it on</button><p class="rolle__status" role="status"></p></div>
+Subject: <span class="ph" data-ph="Subject">[Subject, e.g. two hands placing a puzzle piece into an office building]</span>
+Style: Ink drawing, flat, lots of white space, only <span class="ph" data-ph="Accent color">[Accent color, e.g. dark red]</span> and black.
+Format: Landscape. Subject in the right half, empty space on the left for text.
+Exclusions: no text in the image, no logos, no well-known characters, no real people.</mark></pre>
+<div class="rolle__knoepfe"><button type="button" class="knopf knopf--primaer knopf--klein" data-kopieren="heute-text" data-erfolg="Copied. Now paste it into Microsoft Copilot Chat." data-nur-js>Copy prompt</button><button type="button" class="knopf knopf--klein" data-weitergeben="heute-text" data-herkunft="Technique from the Power Platform Dojo: copilot.ninja/en/3&#10;Source: Microsoft Learn, as of October 15, 2026" data-nur-js>Pass it on</button><p class="rolle__status" role="status"></p></div>
 </div>
-<p><a class="knopf knopf--leise" href="../techniken/pre-mortem-fuer-projekte/">Full technique with guide, limits and source</a></p>
+<p><a class="knopf knopf--leise" href="../techniken/folienbilder-einheitlicher-stil/">Full technique with guide, limits and source</a></p>
 </article></div>
       <aside class="heute__seite" aria-label="Your path">
         <div class="naechster" data-naechster-schritt>
@@ -168,6 +165,7 @@
           <li><a href="../gratis/">Is Microsoft Copilot free?</a></li>
           <li><a href="../heute/">Technique of the day</a></li>
           <li><a href="../vier-wochen/">Through all belts in four weeks</a></li>
+          <li><a href="../stufen/">Copilot step by step</a></li>
           <li><a href="../kalender/montag.ics" download>15 minutes every Monday in your calendar</a></li>
         </ul>
       </nav>
