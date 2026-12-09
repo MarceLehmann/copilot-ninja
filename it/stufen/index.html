@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="it" data-seite="stufen">
+<head>
+<meta charset="utf-8">
+<!-- RAHMEN:HEAD -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://copilot-ninja.goatcounter.com; connect-src 'self' https://copilot-ninja.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3EFF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100D16" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="de" href="https://copilot.ninja/stufen/">
+<link rel="alternate" hreflang="fr" href="https://copilot.ninja/fr/stufen/">
+<link rel="alternate" hreflang="it" href="https://copilot.ninja/it/stufen/">
+<link rel="alternate" hreflang="en" href="https://copilot.ninja/en/stufen/">
+<link rel="alternate" hreflang="x-default" href="https://copilot.ninja/stufen/">
+<link rel="alternate" type="application/atom+xml" title="Power Platform Dojo: nuove tecniche" href="../feed.xml">
+<link rel="preload" href="../../assets/fonts/dojo-display-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="../../assets/css/stufen.css">
+<link rel="stylesheet" href="../../assets/css/druck.css" media="print">
+<script src="../../assets/js/theme-init.js"></script>
+<script src="../../assets/js/texte/it.js" defer></script>
+<script src="../../assets/js/core.js" defer></script>
+<script src="../../assets/js/dojo.js" defer></script>
+<script src="../../assets/js/count.js" data-goatcounter="https://copilot-ninja.goatcounter.com/count" async></script>
+
+<!-- /RAHMEN:HEAD -->
+<title>Copilot passo dopo passo: dal primo prompt all'agente</title>
+<meta name="description" content="Cinque passi da Copilot Chat a Copilot Studio: cosa sai fare a ogni passo, cosa ti serve e quali tecniche del Dojo sono adatte. Con fonti su Microsoft Learn.">
+<link rel="canonical" href="https://copilot.ninja/it/stufen/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Power Platform Dojo · Copilot">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Copilot passo dopo passo: dal primo prompt all'agente">
+<meta property="og:description" content="Cinque passi da Copilot Chat a Copilot Studio, ognuno con licenza, tecniche adatte e fonte su Microsoft Learn.">
+<meta property="og:url" content="https://copilot.ninja/it/stufen/">
+<meta property="og:image" content="https://copilot.ninja/og-image-it.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Power Platform Dojo: la pratica batte l'hype.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://copilot.ninja/it/stufen/#seite",
+      "url": "https://copilot.ninja/it/stufen/",
+      "name": "Copilot passo dopo passo: dal primo prompt all'agente",
+      "description": "Cinque passi da Copilot Chat a Copilot Studio: cosa sai fare a ogni passo, cosa ti serve e quali tecniche del Dojo sono adatte.",
+      "inLanguage": "it",
+      "dateModified": "2026-12-09",
+      "isPartOf": { "@id": "https://copilot.ninja/it/#website" },
+      "author": { "@type": "Person", "name": "Marcel Lehmann", "url": "https://kmupower.com/" },
+      "publisher": { "@id": "https://kmupower.com/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://copilot.ninja/it/" },
+        { "@type": "ListItem", "position": 2, "name": "Copilot passo dopo passo", "item": "https://copilot.ninja/it/stufen/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- RAHMEN:KOPF -->
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="kopf">
+  <div class="wrap kopf__innen">
+    <a class="marke" href="../" aria-label="Power Platform Dojo Copilot, home page"><span class="tusch tusch--ruhe" data-tusch aria-hidden="true"><svg class="tusch__svg" viewBox="0 0 120 160" width="120" height="160" focusable="false" aria-hidden="true"><g class="t-figur"><path class="t-band" d="M89 27l21-8-2 8-17 6zM90 34h22l-3 6-18-2z"/><path class="t-koerper" d="M24 152l2.6-20 .4-20q1-28 3-50c1-26 14-48 36-53l18-3q-4 8 4 18c6 10 7 28 5 46q4 34 7 82z"/><path class="t-gesicht" d="M31 38l62-5 1 13-63 5z"/><path class="t-augen" d="M46 44.6h9M68 42.4h9"/><g class="t-rolle"><path class="t-rolle-blatt" d="M30 114h60v18H30z"/><path class="t-rolle-zeilen" d="M38 120h40M38 126h28"/><path class="t-rolle-enden" d="M25 111h6v24h-6zM89 111h6v24h-6z"/></g><path class="t-guertel-enden" d="M52 107c4 13 14 21 30 25l-2 6c-16-4-26-12-31-28zM57 107c7 9 19 13 37 11l1 6c-19 3-32-3-40-14z"/><path class="t-guertel" d="M28 98l69-2 1 9-70 3zM49 94h11v14H49z"/><g class="t-pinsel"><path class="t-pinsel-stiel" d="M95 134l16-36"/><path class="t-pinsel-spitze" d="M110 99q-1-8 5-13 1 8-2 14z"/><circle class="t-hand" cx="101" cy="121" r="5.5"/></g><path class="t-strich" pathLength="1" d="M24 152l2.6-20 .4-20q1-28 3-50c1-26 14-48 36-53l18-3q-4 8 4 18c6 10 7 28 5 46q4 34 7 82z"/></g></svg></span><span class="marke__wort"><span class="marke__name">Power Platform Dojo</span> <span class="marke__zusatz">Copilot</span></span></a>
+    <nav class="nav" aria-label="Navigazione principale">
+      <ul>
+        <li><a href="../techniken/" data-nav="techniken">Tecniche</a></li>
+        <li><a href="../pruefung/" data-nav="pruefung">Prova di cintura</a></li>
+        <li><a href="../gratis/" data-nav="gratis">Verifica licenza</a></li>
+        <li><a href="../dojo/" data-nav="dojo">Il mio Dojo</a></li>
+        <li><a href="https://powerplatformdojo.com/it/" rel="noopener">Panoramica del Dojo</a></li>
+      </ul>
+    </nav>
+    <div class="kopf__aktionen">
+      <details class="sprachen" data-sprachen><summary class="sprachwahl" aria-label="IT, Scegli la lingua, attuale: Italiano">IT</summary><ul class="sprachen__liste"><li><a href="../../stufen/" hreflang="de" lang="de-CH" data-sprache-wahl="de"><span class="sprachen__kurz" aria-hidden="true">DE</span> Deutsch</a></li><li><a href="../../fr/stufen/" hreflang="fr" lang="fr" data-sprache-wahl="fr"><span class="sprachen__kurz" aria-hidden="true">FR</span> Français</a></li><li><a href="../../it/stufen/" hreflang="it" lang="it" data-sprache-wahl="it" aria-current="true"><span class="sprachen__kurz" aria-hidden="true">IT</span> Italiano</a></li><li><a href="../../en/stufen/" hreflang="en" lang="en" data-sprache-wahl="en"><span class="sprachen__kurz" aria-hidden="true">EN</span> English</a></li></ul></details>
+      <button type="button" class="knopf-icon kopf__suche" data-suche-auf aria-label="Cerca tecniche" aria-keyshortcuts="Control+K Meta+K" data-nur-js><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><kbd aria-hidden="true">Ctrl K</kbd></button>
+      <button type="button" class="knopf-icon" data-theme-toggle aria-pressed="false" aria-label="Modalità scura" data-nur-js><svg class="icon-sonne" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="icon-mond" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+      <button type="button" class="knopf-icon kopf__menue" data-menue-knopf aria-expanded="false" aria-controls="menue" aria-label="Menu" data-nur-js><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h12"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="menue" id="menue" hidden>
+  <div class="menue__kopf">
+    <span class="marke"><span class="tusch tusch--ruhe" data-tusch aria-hidden="true"><svg class="tusch__svg" viewBox="0 0 120 160" width="120" height="160" focusable="false" aria-hidden="true"><g class="t-figur"><path class="t-band" d="M89 27l21-8-2 8-17 6zM90 34h22l-3 6-18-2z"/><path class="t-koerper" d="M24 152l2.6-20 .4-20q1-28 3-50c1-26 14-48 36-53l18-3q-4 8 4 18c6 10 7 28 5 46q4 34 7 82z"/><path class="t-gesicht" d="M31 38l62-5 1 13-63 5z"/><path class="t-augen" d="M46 44.6h9M68 42.4h9"/><g class="t-rolle"><path class="t-rolle-blatt" d="M30 114h60v18H30z"/><path class="t-rolle-zeilen" d="M38 120h40M38 126h28"/><path class="t-rolle-enden" d="M25 111h6v24h-6zM89 111h6v24h-6z"/></g><path class="t-guertel-enden" d="M52 107c4 13 14 21 30 25l-2 6c-16-4-26-12-31-28zM57 107c7 9 19 13 37 11l1 6c-19 3-32-3-40-14z"/><path class="t-guertel" d="M28 98l69-2 1 9-70 3zM49 94h11v14H49z"/><g class="t-pinsel"><path class="t-pinsel-stiel" d="M95 134l16-36"/><path class="t-pinsel-spitze" d="M110 99q-1-8 5-13 1 8-2 14z"/><circle class="t-hand" cx="101" cy="121" r="5.5"/></g><path class="t-strich" pathLength="1" d="M24 152l2.6-20 .4-20q1-28 3-50c1-26 14-48 36-53l18-3q-4 8 4 18c6 10 7 28 5 46q4 34 7 82z"/></g></svg></span><span class="marke__wort"><span class="marke__name">Power Platform Dojo</span> <span class="marke__zusatz">Copilot</span></span></span>
+    <button type="button" class="knopf-icon" data-menue-zu aria-label="Chiudi il menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <nav aria-label="Menu">
+    <ul>
+      <li><a href="../techniken/">Tecniche</a></li>
+      <li><a href="../pruefung/">Prova di cintura</a></li>
+      <li><a href="../gratis/">Verifica licenza</a></li>
+      <li><a href="../heute/">Tecnica del giorno</a></li>
+      <li><a href="../dojo/">Il mio Dojo</a></li>
+      <li><a href="https://powerplatformdojo.com/it/" rel="noopener">Panoramica del Dojo</a></li>
+      <li><a href="../ueber/">Informazioni</a></li>
+      <li><a href="https://powerautomate.ninja/it/" rel="noopener">Dojo per Power Automate</a></li>
+    </ul>
+    <ul class="menue__klein">
+      <li><a href="../vier-wochen/">In quattro settimane attraverso tutte le cinture</a></li>
+      <li><a href="../gratis/nachschlagen/">Copilot senza licenza aggiuntiva: ogni condizione con la sua fonte</a></li>
+      <li><a href="../dojo/profil/">Profilo e tecnica tua</a></li>
+    </ul>
+  </nav>
+</div>
+<dialog class="suche" id="suche" aria-labelledby="suche-titel">
+  <div class="suche__kopf">
+    <h2 id="suche-titel" class="sr-only">Cerca tecniche</h2>
+    <label for="suche-feld" class="sr-only">Termine di ricerca</label>
+    <input id="suche-feld" type="text" role="combobox" inputmode="search" aria-autocomplete="list" aria-expanded="false" aria-controls="suche-liste" autocomplete="off" placeholder="Verbale, contratto, agente">
+    <button type="button" class="knopf-icon" data-suche-leeren aria-label="Cancella il termine di ricerca" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5l5 5M14.5 9.5l-5 5"/></svg></button>
+    <button type="button" class="knopf-icon" data-suche-zu aria-label="Chiudi la ricerca"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <ul class="suche__treffer" id="suche-liste" role="listbox" aria-label="Risultati"></ul>
+  <p class="suche__leer" hidden>Nessuna tecnica trovata. Prova con verbale, contratto o agente.</p>
+</dialog>
+<!-- /RAHMEN:KOPF -->
+<main id="main">
+  <section class="hero stufen-hero" aria-labelledby="h1">
+    <div class="wrap">
+      <nav class="krumen" aria-label="Percorso di navigazione"><ol><li><a href="../">Home</a></li><li><a href="./" aria-current="page">Copilot passo dopo passo</a></li></ol></nav>
+      <span class="label">Percorso</span>
+      <h1 id="h1">Copilot passo dopo passo</h1>
+      <p class="lead">Cinque passi dal tuo primo prompt fino al tuo agente in Copilot Studio. Parti da dove sei oggi e vai avanti solo quando il tuo compito lo richiede.</p>
+      <nav class="treppe" aria-label="I cinque passi">
+        <ol>
+          <li data-stufe="1"><a href="#stufe-1"><span class="treppe__nr">1</span> Primi prompt</a></li>
+          <li data-stufe="2"><a href="#stufe-2"><span class="treppe__nr">2</span> Prompt con file</a></li>
+          <li data-stufe="3"><a href="#stufe-3"><span class="treppe__nr">3</span> I tuoi agenti</a></li>
+          <li data-stufe="4"><a href="#stufe-4"><span class="treppe__nr">4</span> Dati di lavoro</a></li>
+          <li data-stufe="5"><a href="#stufe-5"><span class="treppe__nr">5</span> Copilot Studio</a></li>
+        </ol>
+      </nav>
+      <p class="stufen-hinweis">Questa pagina parla delle tue competenze. Quale licenza hai e cosa contiene lo chiarisce la <a href="../gratis/">verifica licenza</a>. I quattro livelli di licenza con il testo esatto si trovano in <a href="../gratis/nachschlagen/#stufen">ogni condizione con la sua fonte</a>. Non è una consulenza sulle licenze: fa fede la fonte collegata su Microsoft Learn.</p>
+    </div>
+  </section>
+
+  <section class="sektion stufenweg" aria-label="I cinque passi nel dettaglio">
+    <div class="wrap">
+      <ol class="stufenweg__liste" role="list">
+        <li class="stufenweg__stufe" id="stufe-1" data-stufe="1" data-geprueft="2026-12-09">
+          <span class="stufenweg__nr" aria-hidden="true">1</span>
+          <div class="stufenweg__inhalt">
+            <h2 id="h-stufe-1"><span class="stufenweg__vor">Passo 1</span> Primi prompt in Copilot Chat</h2>
+            <p class="stufenweg__kurz">Apri Copilot Chat su copilot.cloud.microsoft, nell'app Copilot o in Edge e accedi con il tuo account aziendale. Se non fornisci nulla, Copilot Chat basa le risposte sul web.</p>
+            <div class="stufenweg__spalten">
+              <div>
+                <h3>Cosa sai fare dopo</h3>
+                <ul class="arrow-list">
+                  <li>Far scrivere, accorciare e riformulare testi.</li>
+                  <li>Fare domande e far documentare la risposta con la ricerca web.</li>
+                  <li>Insistere finché la risposta va bene, invece di ricominciare.</li>
+                </ul>
+              </div>
+              <div class="stufenweg__bedarf">
+                <h3>Cosa ti serve</h3>
+                <p>Un account aziendale o scolastico (Microsoft Entra) in un'organizzazione con una licenza Microsoft 365 idonea. Secondo Microsoft include Copilot Chat (Basic). La protezione dei dati aziendali vale quando accedi con l'account Entra. Lo riconosci dallo scudo verde. Il tuo reparto IT può disattivare la ricerca web.</p>
+                <p><a class="zugang zugang--frei" href="../gratis/nachschlagen/#stufe-1"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>Livello di licenza 1: senza licenza aggiuntiva</a></p>
+              </div>
+            </div>
+            <div class="stufenweg__ueben">
+              <h3>Allenarsi nel Dojo</h3>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="1">Cintura bianca</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/erst-befragen-dann-schreiben/">N. 1 L'interrogatorio</a> <span>Fatti fare domande prima di scrivere</span></li>
+                <li><a href="../techniken/fachtext-in-klartext/">N. 2 La scrittura chiara</a> <span>Testo tecnico in linguaggio chiaro, con elenco delle perdite</span></li>
+              </ul>
+            </div>
+            <p class="stufenweg__bereit"><strong>Pronto per il passo 2</strong> quando usi Copilot Chat ogni settimana e noti: più gli dai, migliore è la risposta.</p>
+            <p class="klein stufenweg__quelle">Fonte: <a href="https://learn.microsoft.com/it-it/copilot/plan/copilot-overview" rel="noopener">Learn: copilot/overview</a>, aggiornato al 9 dicembre 2026.</p>
+          </div>
+        </li>
+
+        <li class="stufenweg__stufe" id="stufe-2" data-stufe="2" data-geprueft="2026-12-09">
+          <span class="stufenweg__nr" aria-hidden="true">2</span>
+          <div class="stufenweg__inhalt">
+            <h2 id="h-stufe-2"><span class="stufenweg__vor">Passo 2</span> Buoni prompt con file e contesto</h2>
+            <p class="stufenweg__kurz">Microsoft indica quattro elementi di un buon prompt: obiettivo, contesto, fonte e aspettative. La fonte la porti tu. Incolli del testo, carichi un file o lo selezioni.</p>
+            <div class="stufenweg__spalten">
+              <div>
+                <h3>Cosa sai fare dopo</h3>
+                <ul class="arrow-list">
+                  <li>Scrivere prompt con obiettivo, contesto, fonte e aspettative, senza modello.</li>
+                  <li>Caricare offerte, contratti o tabelle e farli analizzare con i riferimenti.</li>
+                  <li>Far controllare una bozza rispetto alla fonte prima di inviarla.</li>
+                </ul>
+              </div>
+              <div class="stufenweg__bedarf">
+                <h3>Cosa ti serve</h3>
+                <p>Niente in più rispetto al passo 1. Senza licenza aggiuntiva, Copilot Chat non recupera da solo i dati della tua azienda tramite Microsoft Graph. Li carichi tu, oppure usi Copilot Chat in Outlook e Teams con il contenuto che hai aperto. Per alcune funzioni valgono limiti di utilizzo equo.</p>
+                <p><a class="zugang zugang--frei" href="../gratis/nachschlagen/#stufe-1"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>Livello di licenza 1: senza licenza aggiuntiva</a></p>
+              </div>
+            </div>
+            <div class="stufenweg__ueben">
+              <h3>Allenarsi nel Dojo</h3>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="2">Cintura gialla</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/text-aus-empfaengersicht-angreifen/">N. 5 L'avversario allo specchio</a> <span>Attacca il tuo testo dal punto di vista del destinatario</span></li>
+                <li><a href="../techniken/entwurf-gegen-quelle-pruefen/">N. 6 L'occhio di falco</a> <span>Controllare una bozza rispetto al documento di partenza</span></li>
+              </ul>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="3">Cintura arancione</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/offerten-vergleichen/">N. 9 Il duello delle offerte</a> <span>Confrontare più offerte</span></li>
+                <li><a href="../techniken/webrecherche-mit-quellen/">N. 12 La pista</a> <span>Ricerca sul web con obbligo di fonti</span></li>
+              </ul>
+            </div>
+            <p class="stufenweg__bereit"><strong>Pronto per il passo 3</strong> quando copi di continuo lo stesso buon prompt. Allora conviene un agente che lo conservi per te.</p>
+            <p class="klein stufenweg__quelle">Fonte: <a href="https://learn.microsoft.com/it-it/training/modules/write-effective-prompts-do-more-prompting/" rel="noopener">Learn: Write effective prompts</a> e <a href="https://learn.microsoft.com/it-it/copilot/plan/copilot-overview" rel="noopener">copilot/overview</a>, aggiornato al 9 dicembre 2026.</p>
+          </div>
+        </li>
+
+        <li class="stufenweg__stufe" id="stufe-3" data-stufe="3" data-geprueft="2026-12-09">
+          <span class="stufenweg__nr" aria-hidden="true">3</span>
+          <div class="stufenweg__inhalt">
+            <h2 id="h-stufe-3"><span class="stufenweg__vor">Passo 3</span> I tuoi agenti con conoscenze dal web</h2>
+            <p class="stufenweg__kurz">Un agente conserva istruzioni e fonti di conoscenza, così non devi reinserirle ogni volta. In Agent Builder descrivi in linguaggio semplice cosa deve fare, lo provi e lo condividi. Agent Builder funziona in Copilot Chat e in Teams su desktop e web, non nelle app per dispositivi mobili.</p>
+            <div class="stufenweg__spalten">
+              <div>
+                <h3>Cosa sai fare dopo</h3>
+                <ul class="arrow-list">
+                  <li>Trasformare il tuo prompt migliore in un agente.</li>
+                  <li>Limitare un agente a siti web pubblici, per esempio il tuo.</li>
+                  <li>Provare e affinare le istruzioni finché le risposte sono corrette.</li>
+                </ul>
+              </div>
+              <div class="stufenweg__bedarf">
+                <h3>Cosa ti serve</h3>
+                <p>Secondo Microsoft, gli agenti basati solo su istruzioni e siti web pubblici sono inclusi in Copilot Chat. Se puoi aprire Agent Builder da solo dipende dalle licenze e dalle impostazioni del tuo tenant. Microsoft non lo descrive ovunque allo stesso modo. Gli agenti con conoscenze da SharePoint o da connettori funzionano senza licenza solo con il pagamento a consumo e sono disattivati per impostazione predefinita. Agent Builder non crea azioni verso servizi esterni.</p>
+                <p><a class="zugang zugang--builder" href="../gratis/nachschlagen/#stufe-2"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.4"/></svg>Livello di licenza 2: Agent Builder</a></p>
+              </div>
+            </div>
+            <div class="stufenweg__ueben">
+              <h3>Allenarsi nel Dojo</h3>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="4">Cintura verde</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/aus-chat-einen-agent-machen/">N. 14 L'impronta</a> <span>Trasforma la tua chat migliore in un agente</span></li>
+                <li><a href="../techniken/agent-fuer-die-eigene-website/">N. 15 Il guardiano</a> <span>Agente che conosce solo il tuo sito web</span></li>
+                <li><a href="../techniken/agent-anweisungen-pruefen/">N. 17 Il controllo della pergamena</a> <span>Controlla le istruzioni dell'agente prima del test</span></li>
+              </ul>
+            </div>
+            <p class="stufenweg__bereit"><strong>Pronto per il passo 4</strong> quando il tuo agente o la tua chat devono conoscere e-mail, file e riunioni interne senza che tu li carichi.</p>
+            <p class="klein stufenweg__quelle">Fonte: <a href="https://learn.microsoft.com/it-it/copilot/manage/manage-agents-copilot-chat" rel="noopener">Learn: copilot/agents</a> e <a href="https://learn.microsoft.com/it-it/plugins/agent-builder" rel="noopener">Agent Builder overview</a>, aggiornato al 9 dicembre 2026.</p>
+          </div>
+        </li>
+
+        <li class="stufenweg__stufe" id="stufe-4" data-stufe="4" data-geprueft="2026-12-09">
+          <span class="stufenweg__nr" aria-hidden="true">4</span>
+          <div class="stufenweg__inhalt">
+            <h2 id="h-stufe-4"><span class="stufenweg__vor">Passo 4</span> Copilot con i tuoi dati di lavoro</h2>
+            <p class="stufenweg__kurz">Con la licenza aggiuntiva Microsoft 365 Copilot (Premium), Copilot basa le risposte anche su e-mail, file, riunioni e chat, tramite Microsoft Graph e Work IQ. Non devi più caricare nulla. In più hai tutte le funzionalità di Copilot in Word, Excel, PowerPoint e OneNote.</p>
+            <div class="stufenweg__spalten">
+              <div>
+                <h3>Cosa sai fare dopo</h3>
+                <ul class="arrow-list">
+                  <li>Fare domande sulla tua casella di posta, sul calendario e sui tuoi file.</li>
+                  <li>Usare Copilot in Word, Excel, PowerPoint e OneNote con tutte le funzionalità.</li>
+                  <li>Usare agenti che accedono a SharePoint e ai dati del tuo tenant, senza che l'amministratore configuri il pagamento a consumo.</li>
+                </ul>
+              </div>
+              <div class="stufenweg__bedarf">
+                <h3>Cosa ti serve</h3>
+                <p>La licenza aggiuntiva Microsoft 365 Copilot. Senza di essa ci sono due livelli: Copilot Chat (Basic) senza Copilot nelle app e Microsoft 365 Copilot (Basic) con Copilot in Word, Excel, PowerPoint e OneNote, ma nella chat solo con dati web. L'etichetta nel prodotto mostra il tuo livello. Licenza e configurazione del tenant decidono cosa hai a disposizione. Prima di acquistare, verifica quali compiti hanno davvero bisogno della licenza.</p>
+                <p><a class="zugang zugang--lizenz" href="../gratis/nachschlagen/#stufe-3"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="5.5" cy="8" r="3"/><path d="M8.5 8H15M12.5 8v2.5M14.5 8v2"/></svg>Livello di licenza 3: Microsoft 365 Copilot (Premium)</a></p>
+              </div>
+            </div>
+            <div class="stufenweg__ueben">
+              <h3>Allenarsi nel Dojo</h3>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="1">Cintura bianca</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/nach-den-ferien-lagebericht/">N. 4 Il rapporto dell'esploratore</a> <span>Cosa mi sono perso in vacanza</span></li>
+              </ul>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="2">Cintura gialla</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/dossier-vor-der-besprechung/">N. 8 La ricognizione</a> <span>Dossier prima di una riunione</span></li>
+              </ul>
+            </div>
+            <p class="stufenweg__bereit"><strong>Pronto per il passo 5</strong> quando un agente deve rispondere ai clienti sul tuo sito web, creare ticket o avviare processi in altri sistemi.</p>
+            <p class="klein stufenweg__quelle">Fonte: <a href="https://learn.microsoft.com/it-it/copilot/plan/copilot-overview" rel="noopener">Learn: copilot/overview</a> e <a href="https://learn.microsoft.com/it-it/copilot/manage/manage-agents-copilot-chat" rel="noopener">copilot/agents</a>, aggiornato al 9 dicembre 2026.</p>
+          </div>
+        </li>
+
+        <li class="stufenweg__stufe" id="stufe-5" data-stufe="5" data-geprueft="2026-12-09">
+          <span class="stufenweg__nr" aria-hidden="true">5</span>
+          <div class="stufenweg__inhalt">
+            <h2 id="h-stufe-5"><span class="stufenweg__vor">Passo 5</span> Copilot Studio: agenti con conoscenze, strumenti e flussi</h2>
+            <p class="stufenweg__kurz">Secondo Microsoft, Copilot Studio è uno strumento low-code per agenti e workflow. Un agente segue le tue istruzioni, usa le fonti di conoscenza collegate ed esegue azioni tramite strumenti. Colleghi gli agent flow a un agente come strumento. Puoi pubblicare su canali come Teams, Microsoft Copilot o un sito web.</p>
+            <div class="stufenweg__spalten">
+              <div>
+                <h3>Cosa sai fare dopo</h3>
+                <ul class="arrow-list">
+                  <li>Creare un agente con conoscenze, strumenti e un agent flow.</li>
+                  <li>Controllarlo con domande di test e proteggerlo con limiti chiari.</li>
+                  <li>Stimare il consumo in crediti Copilot prima che l'agente vada in produzione.</li>
+                </ul>
+              </div>
+              <div class="stufenweg__bedarf">
+                <h3>Cosa ti serve</h3>
+                <p>Per creare, una di quattro varianti: la licenza utente di Copilot Studio (gratuita, ma richiede nel tenant l'abbonamento a un pacchetto di crediti Copilot), il ruolo «Copilot Studio authors», una licenza Microsoft 365 Copilot o la licenza di valutazione. Con la valutazione crei e provi, ma non puoi pubblicare. In esercizio l'agente consuma crediti Copilot, acquistati con pagamento a consumo, pacchetti prepagati o un piano di preacquisto.</p>
+                <p><a class="zugang zugang--studio" href="../gratis/nachschlagen/#stufe-4"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 3h12v10H2zM2 6h12"/></svg>Livello di licenza 4: Copilot Studio</a></p>
+              </div>
+            </div>
+            <div class="stufenweg__ueben">
+              <h3>Allenarsi nel Dojo</h3>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="5">Cintura blu</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/testfragen-fuer-agents/">N. 18 La prova di cintura</a> <span>20 domande di test per il tuo agente</span></li>
+                <li><a href="../techniken/schutzbaustein-fuer-agents/">N. 19 L'armatura</a> <span>Blocco di protezione per ogni istruzione dell'agente</span></li>
+                <li><a href="../techniken/agent-findet-den-ablauf/">N. 20 Il bivio</a> <span>Agente che trova la procedura giusta</span></li>
+              </ul>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="6">Cintura marrone</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/credit-verbrauch-schaetzen/">N. 23 La bussola dei crediti</a> <span>Stima in anticipo il consumo di crediti di un agente</span></li>
+              </ul>
+              <p class="stufenweg__guertel"><span class="knoten" data-guertel-nr="7">Cintura nera</span></p>
+              <ul class="stufenweg__techniken">
+                <li><a href="../techniken/monatlicher-agent-check/">N. 25 La guardia notturna</a> <span>Controllo mensile dell'agente</span></li>
+              </ul>
+            </div>
+            <p class="stufenweg__bereit"><strong>Padroneggi questo passo</strong> quando il tuo agente è pubblicato e ogni mese verifichi se aiuta ancora e quanto consuma.</p>
+            <p class="klein stufenweg__quelle">Fonte: <a href="https://learn.microsoft.com/it-it/microsoft-copilot-studio/fundamentals-what-is-copilot-studio" rel="noopener">Learn: Copilot Studio overview</a>, <a href="https://learn.microsoft.com/it-it/microsoft-copilot-studio/billing-licensing" rel="noopener">billing-licensing</a> e <a href="https://learn.microsoft.com/it-it/microsoft-copilot-studio/requirements-licensing-subscriptions" rel="noopener">requirements-licensing-subscriptions</a>, aggiornato al 9 dicembre 2026.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sektion nacht" aria-labelledby="h-weiter">
+    <div class="wrap">
+      <div class="sektion__kopf">
+        <span class="label">A che punto sei?</span>
+        <h2 id="h-weiter">Trova il tuo passo con sette domande.</h2>
+        <p>La prova di cintura mostra quali tecniche padroneggi già. Dopo sai da quale passo partire.</p>
+      </div>
+      <p class="knopf-reihe">
+        <a class="knopf knopf--primaer" href="../pruefung/">Alla prova di cintura</a>
+        <a class="knopf" href="../gratis/">Alla verifica licenza</a>
+        <a class="knopf knopf--leise" href="../techniken/">Tutte le tecniche</a>
+      </p>
+<!-- RAHMEN:KURS -->
+<p class="kurs-zeile" data-kurs-status="warteliste">Preferisci proseguire con un accompagnamento? Il <a href="https://www.powerplatformacademy.online/kurse/copilot-expert?utm_source=copilot.ninja&amp;utm_medium=referral&amp;utm_campaign=dojo&amp;utm_content=stufen" rel="noopener">Corso live «Copilot Ninja in 4 Wochen»</a> (in tedesco) della Power Platform Academy dura quattro settimane. Le prossime date non sono ancora fissate: nella pagina del corso puoi metterti in lista d'attesa.</p>
+<!-- /RAHMEN:KURS -->
+    </div>
+  </section>
+</main>
+<!-- RAHMEN:FUSS -->
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss__raster">
+      <div>
+        <p class="fuss__klar">Sito indipendente, senza legami con Microsoft.</p>
+        <p>Un progetto di Marcel Lehmann. Per saperne di più: <a href="https://www.powerplatformacademy.online/" rel="noopener">Power Platform Academy</a>.</p>
+        <p>Tecniche ninja per Microsoft Copilot Chat e Copilot Studio. Ognuna con fonte su Microsoft Learn. Senza iscrizione. Le visite vengono contate senza cookie; vengono salvati solo totali senza dati personali (GoatCounter). I tuoi progressi restano nel tuo browser.</p>
+        <p class="beitragen">Conosci una tecnica che qui manca? <a href="mailto:marcel.lehmann@kmupower.com?subject=Una%20tecnica%20per%20il%20Dojo&amp;body=Titolo%20della%20tecnica%3A%0A%0AProblema%20che%20risolve%3A%0A%0APrompt%20o%20guida%3A%0A%0ALimiti%3A%0A%0AFonte%20su%20Microsoft%20Learn%3A%0A%0APosso%20nominarti%20come%20mittente%3F%20(s%C3%AC%20o%20no)%0A%0APer%20favore%20nessun%20dato%20di%20clienti%2C%20persone%20o%20aziende%20nel%20prompt.">Scrivimi.</a></p>
+      </div>
+      <nav aria-labelledby="fuss-dojo">
+        <h2 id="fuss-dojo">Dojo</h2>
+        <ul>
+          <li><a href="../techniken/">Tutte le tecniche</a></li>
+          <li><a href="../pruefung/">Prova di cintura</a></li>
+          <li><a href="../gratis/">Microsoft Copilot è gratis?</a></li>
+          <li><a href="../heute/">Tecnica del giorno</a></li>
+          <li><a href="../vier-wochen/">In quattro settimane attraverso tutte le cinture</a></li>
+          <li><a href="../stufen/">Copilot passo dopo passo</a></li>
+          <li><a href="../kalender/montag.ics" download>15 minuti ogni lunedì nel tuo calendario</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="fuss-info">
+        <h2 id="fuss-info">Info</h2>
+        <ul>
+          <li><a href="../ueber/">Informazioni sul Dojo</a></li>
+          <li><a href="../impressum/">Note legali</a></li>
+          <li><a href="../datenschutz/">Protezione dei dati</a></li>
+          <li><a href="https://www.powerplatformacademy.online/?utm_source=copilot.ninja&amp;utm_medium=referral&amp;utm_campaign=dojo&amp;utm_content=footer" rel="noopener">Power Platform Academy</a></li>
+          <li><a href="https://kmupower.com/newsletter?utm_source=copilot.ninja&amp;utm_medium=referral&amp;utm_campaign=dojo&amp;utm_content=footer" rel="noopener">Newsletter KMUpower Impuls (in tedesco)</a></li>
+          <li><a href="https://kmupower.com/?utm_source=copilot.ninja&amp;utm_medium=referral&amp;utm_campaign=dojo&amp;utm_content=footer" rel="noopener">KMUpower</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="fuss__dojos fuss__sprachen">
+      <p>Questa pagina in altre lingue: <a href="../../stufen/" hreflang="de" lang="de-CH">Deutsch</a>, <a href="../../fr/stufen/" hreflang="fr" lang="fr">Français</a>, <a href="../../en/stufen/" hreflang="en" lang="en">English</a></p>
+    </div>
+    <div class="fuss__dojos">
+      <p>Altre discipline: <a href="https://powerautomate.ninja/it/" rel="noopener">Power Automate Ninja</a>, <a href="https://powerplatformdojo.com/it/lernpfade/" rel="noopener">Percorsi di apprendimento</a>, <a href="https://powerplatformdojo.com/it/mentoring/" rel="noopener">Dojo Mentoring</a>.</p>
+    </div>
+    <div class="fuss__recht">
+      <p>Non è un'offerta di Microsoft. Sito indipendente di Marcel Lehmann, non gestito, sponsorizzato né approvato da Microsoft. Microsoft, i nomi dei prodotti Power Platform (tra cui Power Apps, Power Automate e Copilot Studio) e Agent Builder, Azure, Bing, Dataverse, Entra, Excel, Microsoft 365, Microsoft Copilot, Microsoft Copilot Chat, Microsoft Graph, Microsoft Learn, Microsoft Teams, OneNote, Outlook, PowerPoint, SharePoint, Windows, Word e Work IQ sono marchi del gruppo di aziende Microsoft. GitHub e GitHub Copilot sono marchi di GitHub, Inc.</p>
+      <p>Niente cookie, niente profili. Le visualizzazioni di pagina vengono contate senza dati personali (GoatCounter). I tuoi progressi restano nel tuo browser.</p>
+      <p><button type="button" class="knopf knopf--klein" data-bewegung-toggle aria-pressed="false" data-nur-js>Movimento disattivato</button></p>
+    </div>
+  </div>
+  <template data-kurs-vorlage><p class="kurs-zeile" data-kurs-status="warteliste">Preferisci proseguire con un accompagnamento? Il <a href="https://www.powerplatformacademy.online/kurse/copilot-expert?utm_source=copilot.ninja&amp;utm_medium=referral&amp;utm_campaign=dojo&amp;utm_content=vorlage" rel="noopener">Corso live «Copilot Ninja in 4 Wochen»</a> (in tedesco) della Power Platform Academy dura quattro settimane. Le prossime date non sono ancora fissate: nella pagina del corso puoi metterti in lista d'attesa.</p></template>
+  <p id="kopier-status" class="sr-only" role="status" aria-live="polite"></p>
+</footer>
+<!-- /RAHMEN:FUSS -->
+</body>
+</html>

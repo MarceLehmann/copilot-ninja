@@ -23,6 +23,7 @@ Kurzfakten:
 - [Alle Fragen der Gürtelprüfung](https://copilot.ninja/pruefung/fragen/): jede Frage mit Auflösung und Quelle
 - [Copilot ohne Zusatzlizenz: jede Bedingung mit Quelle](https://copilot.ninja/gratis/nachschlagen/): Mythen, App-Stufen, Wortlaut der Bedingungen, häufige Fragen, Prüfprotokoll
 - [In vier Wochen durch alle Gürtel](https://copilot.ninja/vier-wochen/): freier Plan zum Selbstlernen
+- [Copilot Stufe für Stufe](https://copilot.ninja/stufen/): fünf Stufen vom ersten Prompt in Copilot Chat bis zum Agent in Copilot Studio, je mit Lizenz, passenden Techniken und Quelle
 - [Über das Dojo](https://copilot.ninja/ueber/): Methode, Dojo-Regeln, was die Seite nicht ist
 - [Volltext aller Techniken](https://copilot.ninja/llms-full.txt): Prompts, Grenzen und Quellen in allen Sprachen (Deutsch, Français, Italiano, English)
 
@@ -70,6 +71,7 @@ Kurzfakten:
 - [Toutes les questions de l’examen de ceinture](https://copilot.ninja/fr/pruefung/fragen/) : chaque question avec la solution et la source
 - [Copilot sans licence supplémentaire : chaque condition avec sa source](https://copilot.ninja/fr/gratis/nachschlagen/) : mythes, niveaux d’applications, formulation exacte des conditions, questions fréquentes, journal de vérification
 - [Parcourir toutes les ceintures en quatre semaines](https://copilot.ninja/fr/vier-wochen/) : plan libre pour apprendre seul
+- [Copilot étape par étape](https://copilot.ninja/fr/stufen/) : cinq étapes, du premier prompt dans Copilot Chat jusqu'à l'agent dans Copilot Studio, chacune avec licence, techniques adaptées et source
 - [À propos du Dojo](https://copilot.ninja/fr/ueber/) : méthode, règles du Dojo, ce que le site n’est pas
 
 ### Techniques
@@ -116,6 +118,7 @@ Kurzfakten:
 - [Tutte le domande della prova di cintura](https://copilot.ninja/it/pruefung/fragen/): ogni domanda con soluzione e fonte
 - [Copilot senza licenza aggiuntiva: ogni condizione con la sua fonte](https://copilot.ninja/it/gratis/nachschlagen/): Miti, livelli delle app, testo letterale delle condizioni, domande frequenti, registro delle verifiche
 - [In quattro settimane attraverso tutte le cinture](https://copilot.ninja/it/vier-wochen/): piano libero per imparare da solo
+- [Copilot passo dopo passo](https://copilot.ninja/it/stufen/): cinque passi dal primo prompt in Copilot Chat fino all'agente in Copilot Studio, ognuno con licenza, tecniche adatte e fonte
 - [Informazioni sul Dojo](https://copilot.ninja/it/ueber/): Metodo, regole del Dojo, cosa il sito non è
 
 ### Tecniche
@@ -162,6 +165,7 @@ Kurzfakten:
 - [All belt exam questions](https://copilot.ninja/en/pruefung/fragen/): each question with the answer and a source
 - [Copilot without an add-on license: every condition with its source](https://copilot.ninja/en/gratis/nachschlagen/): myths, app tiers, conditions word for word, FAQ, review log
 - [Through all belts in four weeks](https://copilot.ninja/en/vier-wochen/): free plan for self-study
+- [Copilot step by step](https://copilot.ninja/en/stufen/): five steps from the first prompt in Copilot Chat to an agent in Copilot Studio, each with license, matching techniques and source
 - [About the Dojo](https://copilot.ninja/en/ueber/): method, Dojo rules, what the site is not
 
 ### Techniques
