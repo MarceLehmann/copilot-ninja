@@ -1054,13 +1054,14 @@ function baueGemeinsam() {
   if (gibtEs('gratis/index.html')) pfade.push(['gratis/', maxGeprueft(lies('gratis/index.html')) || daten.stand]);
   if (gibtEs('gratis/nachschlagen/index.html')) pfade.push(['gratis/nachschlagen/', maxGeprueft(lies('gratis/nachschlagen/index.html')) || daten.stand]);
   pfade.push(['vier-wochen/', STAND]);
-  if (gibtEs('stufen/index.html')) pfade.push(['stufen/', maxGeprueft(lies('stufen/index.html')) || daten.stand]);
+  // lastmod je Sprachfassung aus deren eigenem Prüfdatum (Objekt: Sprachpfad -> Datum)
+  if (gibtEs('stufen/index.html')) pfade.push(['stufen/', Object.fromEntries(SPRACHEN.map(sp => [SP[sp].pfad, (gibtEs(`${SP[sp].pfad}stufen/index.html`) && maxGeprueft(lies(`${SP[sp].pfad}stufen/index.html`))) || daten.stand]))]);
   if (gibtEs('pruefung/fragen/index.html')) pfade.push(['pruefung/fragen/', gibtEs('dojo/selbsttest.json') ? (() => { try { const j = JSON.parse(lies('dojo/selbsttest.json')); return [...JSON.stringify(j).matchAll(/"geprueft_am":"(\d{4}-\d{2}-\d{2})"/g)].map(m => m[1]).sort().pop(); } catch { return null; } })() : null]);
   if (gibtEs('pruefung/index.html')) pfade.push(['pruefung/', gibtEs('dojo/selbsttest.json') ? (() => { try { const j = JSON.parse(lies('dojo/selbsttest.json')); return [...JSON.stringify(j).matchAll(/"geprueft_am":"(\d{4}-\d{2}-\d{2})"/g)].map(m => m[1]).sort().pop(); } catch { return null; } })() : null]);
   pfade.push(['ueber/', RECHT_STAND], ['impressum/', RECHT_STAND], ['datenschutz/', '2026-11-16']);
   const alt = (pfad) => [...SPRACHEN.map(sp => `<xhtml:link rel="alternate" hreflang="${sp}" href="${BASE_URL}${SP[sp].pfad}${pfad}"/>`), `<xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${pfad}"/>`].join('');
   const eintraege = [];
-  for (const [pfad, lastmod] of pfade) for (const sp of SPRACHEN.map(x => SP[x].pfad)) eintraege.push(`  <url><loc>${BASE_URL}${sp}${pfad}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${alt(pfad)}</url>`);
+  for (const [pfad, lm] of pfade) for (const sp of SPRACHEN.map(x => SP[x].pfad)) { const lastmod = lm && typeof lm === 'object' ? lm[sp] : lm; eintraege.push(`  <url><loc>${BASE_URL}${sp}${pfad}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${alt(pfad)}</url>`); }
   schreibe('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${eintraege.join('\n')}\n</urlset>\n`);
   // robots.txt nach dem Muster von powerplatformtip.com (16.10.2026): Suchmaschinen und KI-Crawler ausdruecklich erlaubt,
   // Content-Signal in jeder Gruppe (RFC 9309: ein Crawler liest nur die Gruppe mit seinem Namen). Gilt nur an der Wurzel einer Domain.

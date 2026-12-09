@@ -32,7 +32,9 @@
 .stufenweg__ueben { margin-top: 1.5rem; }
 .stufenweg__guertel { margin: .9rem 0 .35rem; }
 .stufenweg__techniken { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
-.stufenweg__techniken a { font-weight: 600; }
+.stufenweg__techniken a { display: block; padding: .15rem 0; text-decoration: none; color: inherit; }
+.stufenweg__techniken strong { font-weight: 600; color: var(--signal); text-decoration: underline; text-underline-offset: .15em; }
+.stufenweg__techniken a:hover strong, .stufenweg__techniken a:focus-visible strong { text-decoration-thickness: 2px; }
 .stufenweg__techniken span { display: block; font-size: var(--text-sm); color: var(--ink-muted); }
 .stufenweg__bereit { max-width: 66ch; margin: 1.5rem 0 .75rem; padding: .8rem 1rem; border-left: 4px solid var(--signal); border-radius: 0 var(--r-sm) var(--r-sm) 0; background: var(--surface-2); }
 .stufenweg__quelle { color: var(--ink-muted); margin: 0; }
