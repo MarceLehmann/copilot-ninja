@@ -738,7 +738,7 @@ Grenzen:
 
 Quellen: Microsoft Learn: Choose between Agent Builder and Copilot Studio to build your agent (https://learn.microsoft.com/en-us/plugins/copilot-studio-experience); Microsoft Learn: Agents for Microsoft Copilot Chat (https://learn.microsoft.com/en-us/copilot/agents); Microsoft Learn: Build agents in Agent Builder (https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents); Microsoft Learn: Write effective instructions for declarative agents (https://learn.microsoft.com/en-us/plugins/declarative-agent-instructions)
 
-## Nr. 15 Der Torwächter: Agent, der nur deine Website kennt
+## Nr. 15 Der Torwächter: Agent mit deiner Website als Hauptquelle
 
 URL: https://copilot.ninja/techniken/agent-fuer-die-eigene-website/
 Gürtel: Grüner Gürtel. Zugang: Mit Agent Builder ohne Zusatzkosten, deine Website als Wissensquelle; Freischaltung laut Microsoft je nach Lizenz oder Pay-as-you-go. Stand 15.10.2026.
@@ -2018,7 +2018,7 @@ Limites :
 
 Sources : Microsoft Learn : Choisissez entre Agent Builder et Copilot Studio pour créer votre agent (https://learn.microsoft.com/fr-fr/plugins/copilot-studio-experience) ; Microsoft Learn : Acheter et gérer des agents dans Copilot Chat (https://learn.microsoft.com/fr-fr/copilot/agents) ; Microsoft Learn : Créer des agents dans Agent Builder (https://learn.microsoft.com/fr-fr/plugins/agent-builder-build-agents) ; Microsoft Learn : Rédiger des instructions efficaces pour les agents déclaratifs (https://learn.microsoft.com/fr-fr/plugins/declarative-agent-instructions)
 
-## N° 15 Le gardien de la porte : Un agent qui ne connaît que ton site web
+## N° 15 Le gardien de la porte : Un agent avec ton site web comme source principale
 
 URL : https://copilot.ninja/fr/techniken/agent-fuer-die-eigene-website/
 Ceinture : Ceinture verte. Accès : Avec Agent Builder sans frais supplémentaires, ton site web comme source de connaissances ; l'activation dépend selon Microsoft de la licence ou du paiement à l'utilisation. État au 15 octobre 2026.
@@ -3298,7 +3298,7 @@ Limiti:
 
 Fonti: Microsoft Learn: Scegliere tra Agent Builder e Copilot Studio per creare il tuo agente (https://learn.microsoft.com/it-it/plugins/copilot-studio-experience); Microsoft Learn: Acquistare e gestire agenti in Copilot Chat (https://learn.microsoft.com/it-it/copilot/agents); Microsoft Learn: Creare agenti in Agent Builder (https://learn.microsoft.com/it-it/plugins/agent-builder-build-agents); Microsoft Learn: Scrivere istruzioni efficaci per gli agenti dichiarativi (https://learn.microsoft.com/it-it/plugins/declarative-agent-instructions)
 
-## N. 15 Il guardiano: Agente che conosce solo il tuo sito web
+## N. 15 Il guardiano: Agente con il tuo sito web come fonte principale
 
 URL: https://copilot.ninja/it/techniken/agent-fuer-die-eigene-website/
 Cintura: Cintura verde. Accesso: Con Agent Builder senza costi aggiuntivi, il tuo sito web come fonte di conoscenza; la disponibilità secondo Microsoft dipende dalla licenza o dal pay-as-you-go. Aggiornato al 15 ottobre 2026.
@@ -4578,7 +4578,7 @@ Limits:
 
 Sources: Microsoft Learn: Choose between Agent Builder and Copilot Studio to build your agent (https://learn.microsoft.com/en-us/plugins/copilot-studio-experience); Microsoft Learn: Agents for Microsoft Copilot Chat (https://learn.microsoft.com/en-us/copilot/agents); Microsoft Learn: Build agents in Agent Builder (https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents); Microsoft Learn: Write effective instructions for declarative agents (https://learn.microsoft.com/en-us/plugins/declarative-agent-instructions)
 
-## No. 15 The Gatekeeper: Agent that only knows your website
+## No. 15 The Gatekeeper: Agent with your website as its main source
 
 URL: https://copilot.ninja/en/techniken/agent-fuer-die-eigene-website/
 Belt: Green belt. Access: With Agent Builder at no extra cost, your website as the knowledge source; availability per Microsoft depends on license or pay-as-you-go. As of October 15, 2026.

@@ -1649,7 +1649,7 @@
         "Homepage"
       ],
       "titel": "Der Torwächter",
-      "klartitel": "Agent, der nur deine Website kennt",
+      "klartitel": "Agent mit deiner Website als Hauptquelle",
       "guertel": 4,
       "art": "schriftrolle",
       "werkzeug": [
@@ -1707,7 +1707,7 @@
       "geprueft_am": "2026-10-15",
       "ausgefuehrt_am": null,
       "dauer_min": 20,
-      "teilen_text": "Technik 15 aus dem Power Platform Dojo: Der Torwächter. Ein Agent, der nur deine Website kennt, und jede Lücke wird zum Auftrag für die Website. Frei kopierbar, mit Quelle bei Microsoft Learn.",
+      "teilen_text": "Technik 15 aus dem Power Platform Dojo: Der Torwächter. Ein Agent mit deiner Website als Hauptquelle, und jede Lücke wird zum Auftrag für die Website. Frei kopierbar, mit Quelle bei Microsoft Learn.",
       "kombo": "Website, die Fragen beantwortet",
       "kommt_aus": [],
       "weiter_mit": [

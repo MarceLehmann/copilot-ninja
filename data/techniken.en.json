@@ -1186,7 +1186,7 @@
     },
     "t15": {
       "titel": "The Gatekeeper",
-      "klartitel": "Agent that only knows your website",
+      "klartitel": "Agent with your website as its main source",
       "suchbegriffe": [
         "website",
         "web page",
@@ -1243,7 +1243,7 @@
           "titel": "Microsoft Learn: Choose between Agent Builder and Copilot Studio to build your agent"
         }
       ],
-      "teilen_text": "Technique 15 from the Power Platform Dojo: The Gatekeeper. An agent that only knows your website, and every gap becomes a task for the website. Free to copy, with a source on Microsoft Learn.",
+      "teilen_text": "Technique 15 from the Power Platform Dojo: The Gatekeeper. An agent with your website as its main source, and every gap becomes a task for the website. Free to copy, with a source on Microsoft Learn.",
       "kombo": "A website that answers questions",
       "praxis_notiz": null
     },
