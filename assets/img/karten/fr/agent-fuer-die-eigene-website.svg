@@ -6,7 +6,7 @@
 <text x="156" y="142" font-family="Bahnschrift, 'Avenir Next Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="24" letter-spacing="2.5" fill="#B4301A">TECHNIQUE 15 SUR 25</text>
 <text x="489" y="142" font-family="Bahnschrift, 'Avenir Next Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif" font-weight="600" font-size="24" letter-spacing="1" fill="#4E525B">CEINTURE VERTE</text>
 <text x="80" y="228" font-size="68" font-family="Bahnschrift, 'Avenir Next Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif" font-weight="700" fill="#15171B" letter-spacing="-1">Le gardien de la porte</text>
-<text x="80" y="278" font-size="28" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-weight="600" fill="#4E525B">Un agent qui ne connaît que ton site web</text>
+<text x="80" y="278" font-size="28" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-weight="600" fill="#4E525B">Un agent avec ton site web comme source principale</text>
 <rect x="80" y="308" width="6" height="76" fill="#B4301A"/>
 <text x="104" y="338" font-size="30" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" fill="#15171B">Chaque réponse «Ce n'est pas sur notre site web» te</text>
 <text x="104" y="378" font-size="30" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" fill="#15171B">montre ce qui manque sur ton site.</text>

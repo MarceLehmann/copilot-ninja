@@ -1161,7 +1161,7 @@
     },
     "t15": {
       "titel": "Il guardiano",
-      "klartitel": "Agente che conosce solo il tuo sito web",
+      "klartitel": "Agente con il tuo sito web come fonte principale",
       "suchbegriffe": [
         "sito web",
         "pagina web",
@@ -1218,7 +1218,7 @@
           "titel": "Microsoft Learn: Scegliere tra Agent Builder e Copilot Studio per creare il tuo agente"
         }
       ],
-      "teilen_text": "Tecnica 15 dal Power Platform Dojo: Il guardiano. Un agente che conosce solo il tuo sito web, e ogni lacuna diventa un compito per il sito. Da copiare liberamente, con fonte su Microsoft Learn.",
+      "teilen_text": "Tecnica 15 dal Power Platform Dojo: Il guardiano. Un agente con il tuo sito web come fonte principale, e ogni lacuna diventa un compito per il sito. Da copiare liberamente, con fonte su Microsoft Learn.",
       "kombo": "Un sito web che risponde alle domande",
       "praxis_notiz": null
     },

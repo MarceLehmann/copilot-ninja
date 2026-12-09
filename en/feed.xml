@@ -157,7 +157,7 @@
     <link href="https://copilot.ninja/en/techniken/agent-fuer-die-eigene-website/"/>
     <published>2026-10-15T00:00:00Z</published>
     <updated>2026-10-15T00:00:00Z</updated>
-    <summary>Agent that only knows your website. Every answer “That is not on our website” is a hint about what your website is missing.</summary>
+    <summary>Agent with your website as its main source. Every answer “That is not on our website” is a hint about what your website is missing.</summary>
   </entry>
   <entry>
     <title>Technique 16: The Sparring Partner</title>

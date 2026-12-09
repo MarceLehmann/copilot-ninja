@@ -1172,7 +1172,7 @@
     },
     "t15": {
       "titel": "Le gardien de la porte",
-      "klartitel": "Un agent qui ne connaît que ton site web",
+      "klartitel": "Un agent avec ton site web comme source principale",
       "suchbegriffe": [
         "site web",
         "page web",
@@ -1226,7 +1226,7 @@
           "titel": "Microsoft Learn: Choisissez entre Agent Builder et Copilot Studio pour créer votre agent"
         }
       ],
-      "teilen_text": "Technique 15 du Power Platform Dojo: Le gardien de la porte. Un agent qui ne connaît que ton site web, et chaque lacune devient une tâche pour le site. À copier librement, avec la source sur Microsoft Learn.",
+      "teilen_text": "Technique 15 du Power Platform Dojo: Le gardien de la porte. Un agent avec ton site web comme source principale, et chaque lacune devient une tâche pour le site. À copier librement, avec la source sur Microsoft Learn.",
       "kombo": "Un site web qui répond aux questions",
       "praxis_notiz": null
     },
