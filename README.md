@@ -68,6 +68,7 @@ node scripts/build.mjs --vorschau      Vorschau mit allen Einträgen, nicht frei
 node scripts/build.mjs --produktion    nur freigegebene Einträge
 node scripts/links.mjs                 interne Links unter beiden Basen prüfen
 node scripts/links.mjs --livegang      zusätzlich Abbruch, solange Vorschau-Seiten im Ordner liegen
+node scripts/regression.mjs [--live]   gebaute Seiten prüfen, optional auch die URLs der Live-Sitemap abrufen
 ```
 
 ## Vor jedem Push
