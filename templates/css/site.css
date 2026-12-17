@@ -642,3 +642,9 @@ a.pfadzeile__name:hover { color: var(--signal); }
 
 .tdk__inhalt, .heute__kopf > div { min-width: 0; }
 .tdk__titel + .metazeile, .heute__titel + .metazeile { margin-top: .75rem; }
+
+/* Design-Audit 17.12.2026: Tippflaechen mindestens 44 px (Links in Listen, Karten und Fuss; Fliesstext-Links bleiben inline) */
+.krumen a, .fuss li a { min-height: 44px; }
+.karte__titel a, .tdk__titel a, .momente-kurz a, a.pfadzeile__name, a.zugang, .fuss__dojos a { display: inline-flex; align-items: center; min-height: 44px; }
+.fuss__dojos a { padding-block: 0; }
+.stufenweg__quelle a { display: inline-flex; align-items: center; min-height: 44px; }
